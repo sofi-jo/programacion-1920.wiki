@@ -8,4 +8,5 @@
 * git pull [actualizar cambios que esta en el servidor]
 
 
- 
+![](https://raw.githubusercontent.com/sofi-jo/programacion-1920/master/lourdes.jpg)
+<img src="https://raw.githubusercontent.com/sofi-jo/programacion-1920/master/lourdes.jpg" width="2000">
