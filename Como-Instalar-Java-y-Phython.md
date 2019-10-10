@@ -19,3 +19,4 @@
 * Instalamos el programa
 ![](https://github.com/sofi-jo/programacion-1920/blob/master/Python%205.PNG)
 * Comprobamos que el programa se encuentre instalado y se haya realizado de manera correcta
+![](https://github.com/sofi-jo/programacion-1920/blob/master/python%20%206.png)
