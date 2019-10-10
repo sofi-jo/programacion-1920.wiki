@@ -11,5 +11,11 @@
 
 ## Instalación de Python
 * Ingresar al siguiente link: https://www.python.org/ Aqui seleccionaremos la opción de descargas
+![](https://github.com/sofi-jo/programacion-1920/blob/master/Python%201.PNG)
 * Seleccionamos la opcion de Windows y realizamos la descarga de acuerdo a los bits del sistema operativo
-* 
+![](https://github.com/sofi-jo/programacion-1920/blob/master/Python%203.PNG)
+* Realizamos la descarga
+![](https://github.com/sofi-jo/programacion-1920/blob/master/Python%204.PNG)
+* Instalamos el programa
+![](https://github.com/sofi-jo/programacion-1920/blob/master/Python%205.PNG)
+* Comprobamos que el programa se encuentre instalado y se haya realizado de manera correcta
