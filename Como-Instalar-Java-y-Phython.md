@@ -5,4 +5,4 @@ La instalación de JDK + NetBeans es muy importante para empezar a programar, ad
 ![](https://github.com/sofi-jo/programacion-1920/blob/master/java%201.PNG)
 ![](https://github.com/sofi-jo/programacion-1920/blob/master/java%202.PNG)
 1. Luego de la descarga seguimos con la instalación. Esta parte es muy sencilla pues solo debemos seguir los pasos dados hasta que nos aparezca el icono finalizar.
-
+1. Por último, una vez instalado el programa lo abrimos para comprobar que el proceso se haya realizado de manera correcta.
